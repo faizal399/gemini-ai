@@ -1,5 +1,4 @@
 import React, { useContext } from "react";
-import runChat from "../../config/gemini";
 import ReactMarkdown from "react-markdown";
 import { Context } from "../../context/Context";
 import { MdOutlineWbSunny } from "react-icons/md";
@@ -9,18 +8,13 @@ import { assets } from "../../assets/assets";
 
 const Main = () => {
   const {
-    previousPrompt,
-    setPreviousPrompt,
     onSent,
     typedText,
-    setRecentPrompt,
     recentPrompt,
     showResult,
     loading,
-    resultData,
     input,
     dark,
-    setDark,
     setInput,
     toggleTheme,
   } = useContext(Context);
